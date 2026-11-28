@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Full-bleed square: iOS and Android apply their own rounded mask.
+       Artwork stays inside the central 80% so it survives "maskable" cropping. -->
+  <rect width="512" height="512" fill="#9fe870"/>
+  <g fill="#163300">
+    <rect x="132" y="292" width="56" height="96" rx="14"/>
+    <rect x="228" y="228" width="56" height="160" rx="14"/>
+    <rect x="324" y="148" width="56" height="240" rx="14"/>
+  </g>
+  <path d="M128 236 L228 160 L292 196 L384 112" fill="none" stroke="#0e0f0c" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="384" cy="112" r="18" fill="#0e0f0c"/>
+</svg>
